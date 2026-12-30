@@ -1,3 +1,9 @@
+const favicon = document.createElement('link');
+favicon.rel = 'icon';
+favicon.type = 'image/svg+xml';
+favicon.href = 'favicon.svg';
+document.head.appendChild(favicon);
+
 const CART_KEY = 'indiwood-cart-v1';
 const getProducts = () => window.INDIWOOD_PRODUCTS || {};
 const money = (value) => new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 }).format(value);
